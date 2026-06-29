@@ -1,0 +1,19 @@
+B2B/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── utils/
+│   │   ├── matcher.js
+│   │   ├── mockData.js
+│   │   └── standardizer.js
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── dist/
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
